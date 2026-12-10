@@ -2,7 +2,7 @@
 
 A desktop app that installs the right camera driver for your Advantech MIC-AI system. It detects your board and JetPack version, shows only the drivers that match, then downloads, verifies and installs the one you pick.
 
-Driver packages are downloaded from [MIC-AI-camera-driver](https://github.com/advantech-edge-ai/MIC-AI-camera-driver), the download center for Advantech MIC-AI camera drivers. This app is a graphical alternative to the auto-install script in that repository.
+Driver packages are downloaded from [MIC-AI-camera-driver](https://github.com/advantech-EdgeAI/MIC-AI-camera-driver), the download center for Advantech MIC-AI camera drivers. This app is a graphical alternative to the auto-install script in that repository.
 
 ![Select a camera driver](docs/images/select.png)
 
@@ -16,7 +16,7 @@ Driver packages are downloaded from [MIC-AI-camera-driver](https://github.com/ad
 - Internet access to `github.com`
 - An account with administrator (`sudo`) permission
 
-> MIC-735AR (IGX 2.0) has not been verified with this app yet. Please use the auto-install script in [MIC-AI-camera-driver](https://github.com/advantech-edge-ai/MIC-AI-camera-driver) for that system.
+> MIC-735AR (IGX 2.0) has not been verified with this app yet. Please use the auto-install script in [MIC-AI-camera-driver](https://github.com/advantech-EdgeAI/MIC-AI-camera-driver) for that system.
 
 ## Install
 
@@ -24,11 +24,11 @@ Open a terminal on the MIC-AI system and run:
 
 ```bash
 wget -O /tmp/advantech-camera-installer_all.deb \
-  https://github.com/advantech-edge-ai/MIC-AI-camera-installer/releases/latest/download/advantech-camera-installer_all.deb
+  https://github.com/advantech-EdgeAI/MIC-AI-camera-installer/releases/latest/download/advantech-camera-installer_all.deb
 sudo apt install /tmp/advantech-camera-installer_all.deb
 ```
 
-This always installs the latest version. Older versions are available on the [Releases](https://github.com/advantech-edge-ai/MIC-AI-camera-installer/releases) page.
+This always installs the latest version. Older versions are available on the [Releases](https://github.com/advantech-EdgeAI/MIC-AI-camera-installer/releases) page.
 
 ## Quick Start
 
@@ -100,9 +100,9 @@ Camera drivers installed with the app are not removed.
 
 ## Questions
 
-If you have questions about this app, or an installation does not work, please open an [Issue](https://github.com/advantech-edge-ai/MIC-AI-camera-installer/issues) in this repository. Attach the log file shown in the app; logs are saved in `~/.local/share/advantech-camera-installer/`.
+If you have questions about this app, or an installation does not work, please open an [Issue](https://github.com/advantech-EdgeAI/MIC-AI-camera-installer/issues) in this repository. Attach the log file shown in the app; logs are saved in `~/.local/share/advantech-camera-installer/`.
 
-For questions about a camera driver package itself, please open an Issue in [MIC-AI-camera-driver](https://github.com/advantech-edge-ai/MIC-AI-camera-driver/issues).
+For questions about a camera driver package itself, please open an Issue in [MIC-AI-camera-driver](https://github.com/advantech-EdgeAI/MIC-AI-camera-driver/issues).
 
 ## Next Step
 

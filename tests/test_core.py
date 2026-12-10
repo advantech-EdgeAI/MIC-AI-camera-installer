@@ -30,9 +30,9 @@ class CatalogTest(unittest.TestCase):
     def test_parse_fixture(self):
         c = load()
         self.assertEqual(len(c.packages), 42)
-        self.assertEqual(c.probe, "https://github.com/advantech-edge-ai/MIC-AI-camera-driver")
+        self.assertEqual(c.probe, "https://github.com/advantech-EdgeAI/MIC-AI-camera-driver")
         p = next(p for p in c.packages if p.key == "otobrite/imx728/agx_orin/mic_733ao/jp6.2")
-        self.assertTrue(p.url.startswith("https://github.com/advantech-edge-ai/MIC-AI-camera-driver/releases/download/"))
+        self.assertTrue(p.url.startswith("https://github.com/advantech-EdgeAI/MIC-AI-camera-driver/releases/download/"))
         self.assertEqual(p.asset_name, "MIC-733AO_Orin_6.2_V1.0.0_Otobrite_IMX728_V2.tbz2")
         self.assertEqual(c.board_label("mic_733ao"), "MIC-733AO")
         self.assertEqual(c.board_label("mic_999"), "MIC-999")
